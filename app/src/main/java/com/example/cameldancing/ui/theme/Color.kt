@@ -1,7 +1,8 @@
 package com.example.cameldancing.ui.theme
 
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Color.Companion.toArgb
 
 val md3LightColorScheme = lightColorScheme(
     primary = Color(0xFF6D4C41),
