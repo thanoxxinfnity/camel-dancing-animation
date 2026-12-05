@@ -3,8 +3,9 @@ package com.example.cameldancing
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import androidx.compose.material3.Surface
-import com.example.cameldancing.ui.theme.Theme.CamelDancingAnimation
+import androidx.activity.enableEdgeToEdge
+import com.example.cameldancing.ui.theme.CamelDancingAnimation
+import com.example.cameldancing.ui.screen.CamelDancingScreen
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
